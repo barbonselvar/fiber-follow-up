@@ -69,17 +69,21 @@ jobs:
       - name: Run instrumented tests on Android emulator
         if: steps.testbuild.outcome == 'success'
         continue-on-error: true
-        timeout-minutes: 40
+        timeout-minutes: 35
         run: |
           set +e
           exec > >(tee -a out/emulator.log) 2>&1
           export PATH=$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH
           IMG="system-images;android-34;google_apis;x86_64"
-          echo "== installing emulator image"; yes | sdkmanager --install "emulator" "$IMG" > /dev/null; echo "sdkmanager exit $?"
-          echo no | avdmanager create avd -n test -k "$IMG" -d pixel_6 --force
+          echo "== installing emulator image"; yes | sdkmanager --install "emulator" "$IMG" 2>&1 | tr "\r" "\n" | grep -v "^\s*\[" | tail -5
+          export ANDROID_USER_HOME=$HOME/.android ANDROID_AVD_HOME=$HOME/.android/avd
+          mkdir -p $ANDROID_AVD_HOME
+          ls $ANDROID_HOME/system-images/android-34/google_apis/ || echo "image missing"
+          echo no | avdmanager --verbose create avd -n test -k "$IMG" --force
+          echo "avdmanager exit $?"; ls -la $ANDROID_AVD_HOME; emulator -list-avds
           echo "== booting"
           nohup emulator -avd test -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -memory 4096 -partition-size 6000 > out/emulator-process.log 2>&1 &
-          adb wait-for-device
+          timeout 300 adb wait-for-device || { echo "emulator did not start"; cat out/emulator-process.log; exit 0; }
           for i in $(seq 1 120); do
             [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ] && echo "booted after $((i*5))s" && break
             sleep 5

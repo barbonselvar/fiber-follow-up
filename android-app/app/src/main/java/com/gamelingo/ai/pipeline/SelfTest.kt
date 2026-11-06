@@ -13,6 +13,7 @@ import com.gamelingo.ai.data.TranslationMode
 import com.gamelingo.ai.ocr.TextRegion
 import com.gamelingo.ai.render.BoxRenderer
 import com.gamelingo.ai.render.CaptureGeometry
+import kotlinx.coroutines.withTimeout
 
 /**
  * End-to-end check of the real pipeline on a still image: OCR → translation → Mode 1 / Mode 2 rendering,
@@ -52,7 +53,7 @@ object SelfTest {
     }
 
     suspend fun run(app: GameLingoApp, frame: Bitmap, mode: TranslationMode, settings: AppSettings, target: String = "ar"): Outcome {
-        runCatching { app.translator.ensureOfflineModels("en", target, false) }
+        runCatching { withTimeout(180_000) { app.translator.ensureOfflineModels("en", target, false) } }
         val dm = app.resources.displayMetrics
         @Suppress("DEPRECATION")
         val pipeline = TranslationPipeline(app.ocr, app.translator, BoxRenderer(dm.density, dm.scaledDensity))
