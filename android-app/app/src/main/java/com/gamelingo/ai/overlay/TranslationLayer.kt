@@ -64,6 +64,12 @@ class TranslationLayer(private val context: Context) {
         if (!s.item.bitmap.isRecycled) s.item.bitmap.recycle()
     }
 
+    /** Window state of every shown region (used by Diagnostics and the device tests). */
+    fun debugStates(): List<String> = shown.values.map {
+        "${it.item.rect.flattenToString()} attached=${it.view.isAttachedToWindow} shown=${it.view.isShown} " +
+            "drawn=${it.view.width}x${it.view.height} type=${it.params.type}"
+    }
+
     fun clear() {
         shown.values.forEach { OverlayWindows.safeRemove(it.wm, it.view); it.view.setImageDrawable(null) }
         shown.clear()

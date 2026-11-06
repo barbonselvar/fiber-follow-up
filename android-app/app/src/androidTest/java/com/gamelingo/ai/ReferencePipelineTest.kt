@@ -114,6 +114,10 @@ class ReferencePipelineTest {
     fun b_overlayWindowsRenderOnDevice() = runBlocking {
         instr.uiAutomation.executeShellCommand("appops set ${app.packageName} SYSTEM_ALERT_WINDOW allow").close()
         app.settings.update { it.copy(onboardingDone = true) }
+        // Games run in landscape: rotate the device so the reference frame maps onto the screen like a real capture.
+        instr.uiAutomation.setRotation(android.app.UiAutomation.ROTATION_FREEZE_90)
+        instr.uiAutomation.executeShellCommand("am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS").close()
+        SystemClock.sleep(1500)
         val launch = Intent(app, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         instr.startActivitySync(launch)
         SystemClock.sleep(2500)
@@ -130,12 +134,16 @@ class ReferencePipelineTest {
         val res = pipeline.process(ref, PipelineRequest("en", "ar", TranslationMode.OCR_BLACK, AppSettings(), geo, null))
         val layer = TranslationLayer(app)
         instr.runOnMainSync { layer.show(res.items, false) }
-        SystemClock.sleep(1200)
+        SystemClock.sleep(4000)
         instr.uiAutomation.takeScreenshot()?.let { save(it, "21-live-overlay-windows.png") }
+        var states: List<String> = emptyList()
+        instr.runOnMainSync { states = layer.debugStates() }
         instr.runOnMainSync { layer.clear() }
+        instr.uiAutomation.setRotation(android.app.UiAutomation.ROTATION_UNFREEZE)
         File(outDir, "overlay.json").writeText(
             JSONObject().put("items", res.items.size).put("screen", "${wm.width()}x${wm.height()}")
-                .put("rects", JSONArray(res.items.map { it.rect.flattenToString() })).toString(2)
+                .put("rects", JSONArray(res.items.map { it.rect.flattenToString() }))
+                .put("windows", JSONArray(states)).toString(2)
         )
         assertTrue("overlay test produced items", res.items.isNotEmpty())
     }
