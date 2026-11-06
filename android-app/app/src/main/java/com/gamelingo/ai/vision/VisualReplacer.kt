@@ -152,7 +152,7 @@ class VisualReplacer {
             val bgStd = std.toArray().firstOrNull() ?: 0.0
             mean.release(); std.release()
 
-            val style = estimateStyle(rgbCrop, core, bag, bgMean, lh, lineRects)
+            val style = estimateStyle(rgbCrop, grayCrop, core, bag, bgMean, textGray, lh, lineRects)
 
             // --- choose a reconstruction method
             var note = ""
@@ -232,13 +232,19 @@ class VisualReplacer {
         return Core.mean(diff, bgMask).`val`[0] < 6.0
     }
 
-    private fun estimateStyle(rgbCrop: Mat, core: Mat, bag: Bag, bgMean: Double, lh: Int, lineRects: List<Rect>): TextStyle {
+    private fun estimateStyle(
+        rgbCrop: Mat, grayCrop: Mat, core: Mat, bag: Bag, bgMean: Double, textGray: Double, lh: Int, lineRects: List<Rect>,
+    ): TextStyle {
         val n = Core.countNonZero(core)
         if (n == 0) return TextStyle(Color.WHITE, Color.BLACK, true, bgMean < 128)
-        // Erode slightly so anti-aliased edge pixels do not wash out the colour.
-        val eroded = bag.add(Mat())
-        Imgproc.erode(core, eroded, bag.add(Imgproc.getStructuringElement(Imgproc.MORPH_RECT, Size(2.0, 2.0))))
-        val colorMask = if (Core.countNonZero(eroded) > n / 4) eroded else core
+        // Use only the "solid" glyph pixels (closest to the text extreme) so anti-aliased edges
+        // do not wash the colour out towards the background.
+        val light = textGray >= bgMean
+        val thr = bgMean + (textGray - bgMean) * 0.8
+        val strong = bag.add(Mat())
+        Imgproc.threshold(grayCrop, strong, thr, 255.0, if (light) Imgproc.THRESH_BINARY else Imgproc.THRESH_BINARY_INV)
+        Core.bitwise_and(strong, core, strong)
+        val colorMask = if (Core.countNonZero(strong) > n / 8) strong else core
         val tc = Core.mean(rgbCrop, colorMask).`val`
         val textColor = Color.rgb(tc[0].toInt(), tc[1].toInt(), tc[2].toInt())
 

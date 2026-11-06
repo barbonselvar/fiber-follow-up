@@ -80,7 +80,7 @@ jobs:
           export ANDROID_USER_HOME=$HOME/.android ANDROID_AVD_HOME=$HOME/.android/avd
           mkdir -p $ANDROID_AVD_HOME
           ls $ANDROID_HOME/system-images/android-34/google_apis/ || echo "image missing"
-          echo no | avdmanager --verbose create avd -n test -k "$IMG" --force --sdcard 256M
+          echo no | avdmanager --verbose create avd -n test -k "$IMG" -d pixel_6 --force --sdcard 256M
           echo "avdmanager exit $?"; ls -la $ANDROID_AVD_HOME; emulator -list-avds
           echo "== booting"
           nohup emulator -avd test -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -memory 3072 -partition-size 2048 > out/emulator-process.log 2>&1 &

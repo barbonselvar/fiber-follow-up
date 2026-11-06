@@ -87,7 +87,23 @@ class OcrEngine {
         val box = Rect(sorted.first().box)
         sorted.forEach { box.union(it.box) }
         val sep = if (cjk) "" else " "
-        return TextRegion(sorted, box, sorted.joinToString(sep) { it.text }, sorted.map { it.confidence }.average().toFloat())
+        val raw = sorted.joinToString(sep) { it.text }
+        val text = if (cjk) raw else stripIconGlyphs(raw)
+        return TextRegion(sorted, box, text, sorted.map { it.confidence }.average().toFloat())
+    }
+
+    /**
+     * Button icons next to short labels are often read as a stray character ("| Skip", "O Auto", "2 Hide").
+     * For short labels only, drop a leading/trailing token that is a single character (except the words
+     * "I"/"a") or contains no letters at all.
+     */
+    private fun stripIconGlyphs(text: String): String {
+        val tokens = text.trim().split(Regex("\\s+")).toMutableList()
+        if (tokens.size !in 2..4) return text
+        fun junk(t: String) = t.none(Char::isLetter) || (t.length == 1 && t !in setOf("I", "A", "a"))
+        if (tokens.size > 1 && junk(tokens.first()) && tokens.drop(1).any { it.count(Char::isLetter) >= 2 }) tokens.removeAt(0)
+        if (tokens.size > 1 && junk(tokens.last()) && tokens.dropLast(1).any { it.count(Char::isLetter) >= 2 }) tokens.removeAt(tokens.size - 1)
+        return tokens.joinToString(" ")
     }
 
     /** Dialogue that wraps over several lines is sometimes split into separate blocks; join them back. */

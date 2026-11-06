@@ -96,13 +96,14 @@ class TranslationEngine(
         }
         val engineName = if (online && onlineKey != null) settings.onlineEngine.name else "MLKIT"
 
-        // 2. Cache lookup.
+        // 2. Built-in game UI labels, then cache lookup.
         val pending = ArrayList<Int>()
         texts.forEachIndexed { i, t ->
             val src = langs[i]
             if (src == target) {
                 out[i] = TranslationResult(t, t, "SAME", src); return@forEachIndexed
             }
+            UiLabels.lookup(t, target)?.let { out[i] = TranslationResult(t, it, "UI", src); return@forEachIndexed }
             val ck = "$src|$target|$engineName|$t"
             val hit = memory.get(ck) ?: db.cacheGet(src, target, engineName, t)
             if (hit != null) { memory.put(ck, hit); out[i] = TranslationResult(t, hit, "CACHE", src) } else pending += i

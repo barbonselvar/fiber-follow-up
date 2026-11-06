@@ -119,15 +119,15 @@ class ReferencePipelineTest {
         SystemClock.sleep(2500)
         instr.uiAutomation.takeScreenshot()?.let { save(it, "20-app-games-screen.png") }
 
-        // Scale the reference to the emulator screen and draw its translation as live overlay windows.
+        // Treat the full-resolution reference as a capture frame and map it onto this screen exactly like a
+        // real capture at a different resolution (exercises CaptureGeometry + the real overlay windows).
         val dm = app.resources.displayMetrics
         val wm = app.getSystemService(android.view.WindowManager::class.java).maximumWindowMetrics.bounds
         val ref = reference()
-        val scaled = Bitmap.createScaledBitmap(ref, wm.width(), (ref.height * wm.width().toFloat() / ref.width).toInt(), true)
-        val geo = CaptureGeometry(1f, 0, 0, wm.width(), wm.height())
+        val geo = CaptureGeometry(ref.width.toFloat() / wm.width(), 0, 0, wm.width(), wm.height())
         @Suppress("DEPRECATION")
         val pipeline = com.gamelingo.ai.pipeline.TranslationPipeline(app.ocr, app.translator, BoxRenderer(dm.density, dm.scaledDensity))
-        val res = pipeline.process(scaled, PipelineRequest("en", "ar", TranslationMode.OCR_BLACK, AppSettings(), geo, null))
+        val res = pipeline.process(ref, PipelineRequest("en", "ar", TranslationMode.OCR_BLACK, AppSettings(), geo, null))
         val layer = TranslationLayer(app)
         instr.runOnMainSync { layer.show(res.items, false) }
         SystemClock.sleep(1200)
