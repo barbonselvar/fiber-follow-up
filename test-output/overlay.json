@@ -1,0 +1,20 @@
+{
+  "items": 6,
+  "screen": "1080x2400",
+  "rects": [
+    "821 0 1040 85",
+    "600 0 819 85",
+    "670 0 889 85",
+    "530 0 747 83",
+    "756 0 973 83",
+    "155 330 737 452"
+  ],
+  "windows": [
+    "821 0 1040 85 attached=true shown=true drawn=219x85 type=2038",
+    "600 0 819 85 attached=true shown=true drawn=219x85 type=2038",
+    "670 0 889 85 attached=true shown=true drawn=219x85 type=2038",
+    "530 0 747 83 attached=true shown=true drawn=217x83 type=2038",
+    "756 0 973 83 attached=true shown=true drawn=217x83 type=2038",
+    "155 330 737 452 attached=true shown=true drawn=582x122 type=2038"
+  ]
+}

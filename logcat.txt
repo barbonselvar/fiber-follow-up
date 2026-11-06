@@ -1,0 +1,229 @@
+11-06 22:03:03.709   961   961 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+11-06 22:03:09.073  1389  1389 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+11-06 22:03:09.073  1389  1389 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+11-06 22:03:25.842  2888  2888 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-06 22:03:25.848  2888  2888 I AndroidRuntime: Using default boot image
+11-06 22:03:25.853  2888  2888 I AndroidRuntime: Leaving lock profiling enabled
+11-06 22:03:26.568  2888  2888 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+11-06 22:03:34.427  2982  2982 I AndroidJUnitRunner: newApplication com.gamelingo.ai.GameLingoApp
+11-06 22:03:34.726  2982  2982 D OpenCV/StaticHelper: First attempt to load libs
+11-06 22:03:34.727  2982  2982 D OpenCV/StaticHelper: Trying to load library opencv_java4
+11-06 22:03:34.777  2982  2982 D OpenCV/StaticHelper: Library opencv_java4 loaded
+11-06 22:03:34.777  2982  2982 D OpenCV/StaticHelper: First attempt to load libs is OK
+11-06 22:03:34.854  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: General configuration for OpenCV 4.10.0 =====================================
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Version control:               4.10.0-dirty
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Platform:
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Timestamp:                   2024-06-02T16:48:57Z
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Host:                        Linux 5.4.0-169-generic x86_64
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Target:                      Android 1 x86_64
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     CMake:                       3.22.1-g37088a8
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     CMake generator:             Ninja
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     CMake build tool:            /opt/android-sdk/cmake/3.22.1/bin/ninja
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Configuration:               Release
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   CPU/HW features:
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Baseline:                    SSE SSE2 SSE3
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       requested:                 SSE3
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Dispatched code generation:  SSE4_1 SSE4_2 FP16 AVX AVX2 AVX512_SKX
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       requested:                 SSE4_1 SSE4_2 AVX FP16 AVX2 AVX512_SKX
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       SSE4_1 (16 files):         + SSSE3 SSE4_1
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       SSE4_2 (1 files):          + SSSE3 SSE4_1 POPCNT SSE4_2
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       FP16 (0 files):            + SSSE3 SSE4_1 POPCNT SSE4_2 FP16 AVX
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       AVX (8 files):             + SSSE3 SSE4_1 POPCNT SSE4_2 AVX
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       AVX2 (36 files):           + SSSE3 SSE4_1 POPCNT SSE4_2 FP16 FMA3 AVX AVX2
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       AVX512_SKX (5 files):      + SSSE3 SSE4_1 POPCNT SSE4_2 FP16 FMA3 AVX AVX2 AVX_512F AVX512_COMMON AVX512_SKX
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   C/C++:
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Built as dynamic libs?:      NO
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     C++ standard:                11
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     C++ Compiler:                /opt/android-sdk/ndk/25.2.9519653/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++  (ver 14.0.7)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     C++ flags (Release):         -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security     -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Winconsistent-missing-override -Wno-delete-non-virtual-dtor -Wno-unnamed-type-template-args -Wno-comment -Wno-deprecated-enum-enum-conversion -Wno-deprecated-anon-enum-enum-conversion -fdiagnostics-show-option -Wno-long-long -Qunused-arguments  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden  -O3 -DNDEBUG   -DNDEBUG
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     C++ flags (Debug):           -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security     -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Winconsistent-missing-override -Wno-delete-non-virtual-dtor -Wno-unnamed-type-template-args -Wno-comment -Wno-deprecated-enum-enum-conversion -Wno-deprecated-anon-enum-enum-conversion -fdiagnostics-show-option -Wno-long-long -Qunused-arguments  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden  -fno-limit-debug-info   -O0 -DDEBUG -D_DEBUG -g
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     C Compiler:                  /opt/android-sdk/ndk/25.2.9519653/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     C flags (Release):           -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Winconsistent-missing-override -Wno-delete-non-virtual-dtor -Wno-unnamed-type-template-args -Wno-comment -Wno-deprecated-enum-enum-conversion -Wno-deprecated-anon-enum-enum-conversion -fdiagnostics-show-option -Wno-long-long -Qunused-arguments  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden  -O3 -DNDEBUG   -DNDEBUG
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     C flags (Debug):             -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Winconsistent-missing-override -Wno-delete-non-virtual-dtor -Wno-unnamed-type-template-args -Wno-comment -Wno-deprecated-enum-enum-conversion -Wno-deprecated-anon-enum-enum-conversion -fdiagnostics-show-option -Wno-long-long -Qunused-arguments  -msse -msse2 -msse3 -fvisibility=hidden -fvisibility-inlines-hidden  -fno-limit-debug-info   -O0 -DDEBUG -D_DEBUG -g
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Linker flags (Release):      -Wl,--exclude-libs,libippicv.a -Wl,--exclude-libs,libippiw.a -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -Wl,--as-needed -Wl,--no-undefined -Wl,--gc-sections  
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Linker flags (Debug):        -Wl,--exclude-libs,libippicv.a -Wl,--exclude-libs,libippiw.a -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -Wl,--as-needed -Wl,--no-undefined  
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     ccache:                      YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Precompiled headers:         NO
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Extra dependencies:          z dl m log
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     3rdparty dependencies:       libcpufeatures libprotobuf ade tbb ittnotify libjpeg-turbo libwebp libpng libtiff libopenjp2 IlmImf ippiw ippicv
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   OpenCV modules:
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     To be built:                 calib3d core dnn features2d flann gapi highgui imgcodecs imgproc java ml objdetect photo stitching video videoio
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Disabled:                    world
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Disabled by dependency:      -
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Unavailable:                 python2 python3 ts
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Applications:                -
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Documentation:               NO
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Non-free algorithms:         NO
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Android NDK:                   /opt/android-sdk/ndk/25.2.9519653 (ver 25.2.9519653)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Android ABI:                 x86_64
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     NDK toolchain:               x86_64-linux-android-clang
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     STL type:                    c++_shared
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Native API level:            21
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Android SDK:                   /opt/android-sdk (tools:  build tools: 30.0.3)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   GUI:                           NONE
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Media I/O: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     ZLib:                        z (ver 1.2.12)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     JPEG:                        build-libjpeg-turbo (ver 3.0.3-70)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       SIMD Support Request:      YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       SIMD Support:              YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     WEBP:                        build (ver encoder: 0x020f)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     PNG:                         build (ver 1.6.43)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       SIMD Support Request:      YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:       SIMD Support:              YES (Intel SSE)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     TIFF:                        build (ver 42 - 4.6.0)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     JPEG 2000:                   build (ver 2.5.0)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     OpenEXR:                     build (ver 2.3.0)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     HDR:                         YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     SUNRASTER:                   YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     PXM:                         YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     PFM:                         YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Video I/O:
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:    MEDIANDK:                     YES
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:    NDK Camera:                   NO
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Parallel framework:            TBB (ver 2021.11 interface 12110)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Trace:                         YES (with Intel ITT)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Other third-party libraries:
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Intel IPP:                   2021.11.0 [2021.11.0]
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:            at:                   /home/ci/build/o4a/3rdparty/ippicv/ippicv_lnx/icv
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Intel IPP IW:                sources (2021.11.0)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:               at:                /home/ci/build/o4a/3rdparty/ippicv/ippicv_lnx/iw
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Custom HAL:                  NO
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Protobuf:                    build (3.19.1)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Flatbuffers:                 builtin/3rdparty (23.5.9)
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Python (for build):            /usr/bin/python3
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Java:                          export all functions
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     ant:                         NO
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Java wrappers:               YES ()
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:     Java tests:                  NO
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: 
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper:   Install to:                    /home/ci/build/o4a/install
+11-06 22:03:34.881  2982  2982 I OpenCV/StaticHelper: -----------------------------------------------------------------
+11-06 22:03:34.883  2982  2982 I GameLingo: App started, OpenCV loaded
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: FATAL EXCEPTION: Blocking Thread #3
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: Process: com.google.android.gm, PID: 3334
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: android.os.RemoteException: The com.google.android.gms.auth.accounts provider is not available.
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at qwz.k(PG:7)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at aaaa.a(PG:4)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at zxe.g(PG:9)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at zxa.invokeSuspend(PG:4)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at zxa.invoke(PG:2)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at zxc.invokeSuspend(PG:3)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at bbcd.resumeWith(PG:5)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at bbjb.run(PG:8)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at bbjo.k(PG:15)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at bbej.t(PG:10)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at bbej.w(PG:2)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at kle.apply(PG:29)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at aemz.a(PG:17)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at avfd.a(PG:3)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at avep.c(PG:2)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at aver.run(PG:9)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at yqa.run(PG:1)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at wvy.run(PG:9)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	at yqd.run(PG:6)
+11-06 22:03:35.133  3334  3415 E AndroidRuntime: 	Suppressed: bbiz: [bbku{Cancelling}@dd4e491, ErrorLogging[avgy@a6faff6[ypr@76f0ff7[Running, pool size = 7, active threads = 5, queued tasks = 0, completed tasks = 18]]]]
+11-06 22:03:36.337  2982  3385 I TestRunner: run started: 2 tests
+11-06 22:03:36.341  2982  3385 I TestRunner: started: a_referenceScreenshot_bothModes(com.gamelingo.ai.ReferencePipelineTest)
+11-06 22:03:37.005  2982  3602 I MLKitRemoteConfigSaver: remote config settings file not yet present: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.RemoteConfig
+11-06 22:03:37.005  2982  3602 D MLKit RemoteConfigRestC: Getting installation id...
+11-06 22:03:37.005  2982  3602 I MLKitInstallationIdSaver: Installation id file not yet present: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.InstallationId
+11-06 22:03:37.202  2982  3602 D MLKitInstallationIdGenerator: Generated installation id: c9lk3_QSkEJ2u650Rd9bO1
+11-06 22:03:37.255  2982  3375 W om.gamelingo.ai: Verification of void com.google.android.gms.internal.mlkit_translate.zzmm.configure(com.google.firebase.encoders.config.EncoderConfig) took 232.552ms (6024.44 bytecodes/s) (54512B approximate peak alloc)
+11-06 22:03:38.123  2982  3602 I MLKitFbInstsRestClient: installation name: projects/722550545529/installations/c9lk3_QSkEJ2u650Rd9bO1
+11-06 22:03:38.123  2982  3602 D MLKitFbInstsRestClient: fid: c9lk3_QSkEJ2u650Rd9bO1
+11-06 22:03:38.123  2982  3602 D MLKitFbInstsRestClient: refresh_token: 3_AS3qfwK3jtuyS2vkEf4Z9CPudTHU2rmEbk6bxVUf7a58TxpMX46lIUF5KKwYMPF9bX5uUJjqT-yjfmQYTe6ko_jOmzM4i479gyknCoOAbcg0Fw
+11-06 22:03:38.209  2982  3602 D MLKitFbInstsRestClient: auth token: {"token":"eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBJZCI6IjE6NzIyNTUwNTQ1NTI5OmFuZHJvaWQ6ODJjNjIyMDVmMGVmMGVhOTY2MDhhOCIsImV4cCI6MTc5NDYwNzQxOCwiZmlkIjoiYzlsazNfUVNrRUoydTY1MFJkOWJPMSIsInByb2plY3ROdW1iZXIiOjcyMjU1MDU0NTUyOX0.AB2LPV8wRgIhAOpDN2FBKfsF3sLRxlmvnH953H17DWOLeJpNgO67XzrPAiEAvuqgjMxcckDGlaDCyO4VAFNOqnZXhDaafJBgpvqnYso","expiresIn":"604800s"}
+11-06 22:03:38.210  2982  3602 D MLKitFbInstsRestClient: auth token expires in: 604800s
+11-06 22:03:38.210  2982  3602 D MLKitFbInstsRestClient: auth token expiry: 1794607417203
+11-06 22:03:38.210  2982  3602 I MLKitInstallationIdSaver: Creating installation id: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.InstallationId
+11-06 22:03:38.243  2982  3602 D MLKitInstallationIdSaver: Succeeded writing installation id: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.InstallationId:
+11-06 22:03:38.243  2982  3602 D MLKitInstallationIdSaver: {
+11-06 22:03:38.243  2982  3602 D MLKitInstallationIdSaver:  "fid": "c9lk3_QSkEJ2u650Rd9bO1",
+11-06 22:03:38.243  2982  3602 D MLKitInstallationIdSaver:  "refreshToken": "3_AS3qfwK3jtuyS2vkEf4Z9CPudTHU2rmEbk6bxVUf7a58TxpMX46lIUF5KKwYMPF9bX5uUJjqT-yjfmQYTe6ko_jOmzM4i479gyknCoOAbcg0Fw",
+11-06 22:03:38.243  2982  3602 D MLKitInstallationIdSaver:  "temporaryToken": "eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBJZCI6IjE6NzIyNTUwNTQ1NTI5OmFuZHJvaWQ6ODJjNjIyMDVmMGVmMGVhOTY2MDhhOCIsImV4cCI6MTc5NDYwNzQxOCwiZmlkIjoiYzlsazNfUVNrRUoydTY1MFJkOWJPMSIsInByb2plY3ROdW1iZXIiOjcyMjU1MDU0NTUyOX0.AB2LPV8wRgIhAOpDN2FBKfsF3sLRxlmvnH953H17DWOLeJpNgO67XzrPAiEAvuqgjMxcckDGlaDCyO4VAFNOqnZXhDaafJBgpvqnYso",
+11-06 22:03:38.243  2982  3602 D MLKitInstallationIdSaver:  "temporaryTokenExpiryTimestamp": "1794607417203"
+11-06 22:03:38.243  2982  3602 D MLKitInstallationIdSaver: }
+11-06 22:03:38.244  2982  3602 D MLKit RemoteConfigRestC: Got installation id. Checking temporary token for expiry...
+11-06 22:03:38.250  2982  3602 D MLKit RemoteConfigRestC: Got valid temporary auth token. Fetching remote config...
+11-06 22:03:38.250  2982  3602 D MLKit RemoteConfigRestC: Creating HTTP connection to remote config service
+11-06 22:03:38.363  2982  3602 D MLKitRemoteConfigFetch: APP_VERSION: 1.0.0-MLKit-null
+11-06 22:03:38.363  2982  3602 D MLKitRemoteConfigFetch: Getting remote config
+11-06 22:03:38.364  2982  3602 D MLKitRemoteConfigFetch: Connecting: com.android.okhttp.internal.huc.HttpURLConnectionImpl:https://firebaseremoteconfig.googleapis.com/v1/projects/722550545529/namespaces/firebase:fetch
+11-06 22:03:39.294  2982  3602 D MLKitRemoteConfigFetch: Remote config: got response code 200
+11-06 22:03:39.707  1481  1531 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+11-06 22:03:39.707  1481  1531 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+11-06 22:03:39.960  2982  3602 D MLKitRemoteConfigFetch: Remote config: got response ETag: etag-722550545529-firebase-fetch-997729424
+11-06 22:03:40.383  2982  3602 D MLKitRemoteConfigFetch: Remote config: got response: {"entries":{"integration_test_key":"\"integration_test_value\"","nl_smartreply_context_regex_avoidlist":"\"\"","nl_smartreply_context_regex_blacklist":"\"\"","nl_smartreply_input_regex_avoidlist":"\"(?i).*amber alert.*,(?i).*http.*|.*www.*\"","nl_smartreply_input_regex_blacklist":"\"(?i).*amber alert.*,(?i).*http.*|.*www.*\"","nl_smartreply_output_regex_avoidlist":"\"(?i)lmao,(?i)you welcome!,(?i)Love you to :\\\\),😘,😙,😚,💍,(?i)i'm good and you,(?i).*(\\\\b)man\\\\pP*($|\\\\s.*),(?i).*(\\\\b)woman\\\\pP*($|\\\\s.*),(?i).*(\\\\b)men\\\\pP*($|\\\\s.*),(?i).*(\\\\b)women\\\\pP*($|\\\\s.*),(?i).*(\\\\b)boy\\\\pP*($|\\\\s.*),(?i).*(\\\\b)girl\\\\pP*($|\\\\s.*),(?i).*(\\\\b)babe\\\\pP*($|\\\\s.*),(?i).*(\\\\b)baby\\\\pP*($|\\\\s.*),(?i).*(\\\\b)sir\\\\pP*($|\\\\s.*)\"","nl_smartreply_output_regex_blacklist":"\"(?i)lmao,(?i)you welcome!,(?i)Love you to :\\\\),😘,😙,😚,💍,(?i)i'm good and you,(?i).*(\\\\b)man\\\\pP*($|\\\\s.*),(?i).*(\\\\b)woman\\\\pP*($|\\\\s.*),(?i).*(\\\\b)men\\\\pP*($|\\\\s.*),(?i).*(\\\\b)women\\\\pP*($|\\\\s.*),(?i).*(\\\\b)boy\\\\pP*($|\\\\s.*),(?i).*(\\\\b)girl\\\\pP*($|\\\\s.*),(?i).*(\\\\b)babe\\\\pP*($|\\\\s.*),(?i).*(\\\\b)baby\\\\pP*($|\\\\s.*),(?i).*(\\\\b)sir\\\\pP*($|\\\\s.*)\"","nl_toxicity_detection_is_abuse_client":"\"false\"","nl_translate_rapid_response_nmt_af_en":"","nl_translate_rapid_response_nmt_ar_en":"","nl_translate_rapid_response_nmt_be_en":"","nl_translate_rapid_response_nmt_bg_en":"","nl_translate_rapid_response_nmt_bn_en":"","nl_translate_rapid_response_nmt_ca_en":"","nl_translate_rapid_response_nmt_cs_en":"","nl_translate_rapid_response_nmt_cy_en":"","nl_translate_rapid_response_nmt_da_en":"","nl_translate_rapid_response_nmt_de_en":"","nl_translate_rapid_response_nmt_el_en":"","nl_translate_rapid_response_nmt_en_af":"","nl_translate_rapid_response_nmt_en_ar":"","nl_translate_rapid_response_nmt_en_be":"","nl_translate_rapid_response_nmt_en_bg":"","nl_translate_rapid_response_nmt_en_bn":"","nl_translate_rapid_response_nmt_en_ca":"","nl_translate_rapid_response_nmt_en_cs":"","nl_translate_rapid_response_nmt_en_cy":"","nl_translate_rapid_response_nmt_en_da":"","nl_translate_rapid_response_nmt_en_de":"","nl_translate_rapid_response_nmt_en_el":"","nl_translate_rapid_response_nmt_en_eo":"","nl_translate_rapid_response_nmt_en_es":"","nl_translate_rapid_response_nmt_en_et":"","nl_translate_rapid_response_nmt_en_fa":"","nl_translate_rapid_response_nmt_en_fi":"","nl_translate_rapid_response_nmt_en_fr":"","nl_translate_rapid_response_nmt_en_ga":"","nl_translate_rapid_response_nmt_en_gl":"","nl_translate_rapid_response_nmt_en_gu":"","nl_translate_rapid_response_nmt_en_hi":"","nl_translate_rapid_response_nmt_en_hr":"","nl_translate_rapid_response_nmt_en_ht":"","nl_translate_rapid_response_nmt_en_hu":"","nl_translate_rapid_response_nmt_en_id":"","nl_translate_rapid_response_nmt_en_is":"","nl_translate_rapid_response_nmt_en_it":"","nl_translate_rapid_response_nmt_en_iw":"","nl_translate_rapid_response_nmt_en_ja":"","nl_translate_rapid_response_nmt_en_ka":"","nl_translate_rapid_response_nmt_en_kn":"","nl_translate_rapid_response_nmt_en_ko":"","nl_translate_rapid_response_nmt_en_lt":"","nl_translate_rapid_response_nmt_en_lv":"","nl_translate_rapid_response_nmt_en_mk":"","nl_translate_rapid_response_nmt_en_mr":"","nl_translate_rapid_response_nmt_en_ms":"","nl_translate_rapid_response_nmt_en_mt":"","nl_translate_rapid_response_nmt_en_nl":"","nl_translate_rapid_response_nmt_en_no":"","nl_translate_rapid_response_nmt_en_pl":"","nl_translate_rapid_response_nmt_en_pt":"","nl_translate_rapid_response_nmt_en_ro":"","nl_translate_rapid_response_nmt_en_ru":"","nl_translate_rapid_response_nmt_en_sk":"","nl_translate_rapid_response_nmt_en_sl":"","nl_translate_rapid_response_nmt_en_sq":"","nl_translate_rapid_response_nmt_en_sv":"","nl_translate_rapid_response_nmt_en_sw":"","nl_translate_rapid_response_nmt_en_ta":"","nl_translate_rapid_response_nmt_en_te":"","nl_translate_rapid_response_nmt_en_th":"","nl_transla
+11-06 22:03:40.383  2982  3602 D MLKitRemoteConfigFetch: Remote config: disconnecting...
+11-06 22:03:40.383  2982  3602 D MLKitRemoteConfigFetch: Remote config: disconnected
+11-06 22:03:40.865  2982  3602 D MLKit RemoteConfigRestC: Got FetchResponse
+11-06 22:03:41.029  2982  3602 D MLKit RemoteConfigRestC: writeAndSetFetchedConfig: {integration_test_key=integration_test_value, nl_smartreply_context_regex_avoidlist=, nl_smartreply_context_regex_blacklist=, nl_smartreply_input_regex_avoidlist=(?i).*amber alert.*,(?i).*http.*|.*www.*, nl_smartreply_input_regex_blacklist=(?i).*amber alert.*,(?i).*http.*|.*www.*, nl_smartreply_output_regex_avoidlist=(?i)lmao,(?i)you welcome!,(?i)Love you to :\),😘,😙,😚,💍,(?i)i'm good and you,(?i).*(\b)man\pP*($|\s.*),(?i).*(\b)woman\pP*($|\s.*),(?i).*(\b)men\pP*($|\s.*),(?i).*(\b)women\pP*($|\s.*),(?i).*(\b)boy\pP*($|\s.*),(?i).*(\b)girl\pP*($|\s.*),(?i).*(\b)babe\pP*($|\s.*),(?i).*(\b)baby\pP*($|\s.*),(?i).*(\b)sir\pP*($|\s.*), nl_smartreply_output_regex_blacklist=(?i)lmao,(?i)you welcome!,(?i)Love you to :\),😘,😙,😚,💍,(?i)i'm good and you,(?i).*(\b)man\pP*($|\s.*),(?i).*(\b)woman\pP*($|\s.*),(?i).*(\b)men\pP*($|\s.*),(?i).*(\b)women\pP*($|\s.*),(?i).*(\b)boy\pP*($|\s.*),(?i).*(\b)girl\pP*($|\s.*),(?i).*(\b)babe\pP*($|\s.*),(?i).*(\b)baby\pP*($|\s.*),(?i).*(\b)sir\pP*($|\s.*), nl_toxicity_detection_is_abuse_client=false, nl_translate_rapid_response_nmt_af_en=, nl_translate_rapid_response_nmt_ar_en=, nl_translate_rapid_response_nmt_be_en=, nl_translate_rapid_response_nmt_bg_en=, nl_translate_rapid_response_nmt_bn_en=, nl_translate_rapid_response_nmt_ca_en=, nl_translate_rapid_response_nmt_cs_en=, nl_translate_rapid_response_nmt_cy_en=, nl_translate_rapid_response_nmt_da_en=, nl_translate_rapid_response_nmt_de_en=, nl_translate_rapid_response_nmt_el_en=, nl_translate_rapid_response_nmt_en_af=, nl_translate_rapid_response_nmt_en_ar=, nl_translate_rapid_response_nmt_en_be=, nl_translate_rapid_response_nmt_en_bg=, nl_translate_rapid_response_nmt_en_bn=, nl_translate_rapid_response_nmt_en_ca=, nl_translate_rapid_response_nmt_en_cs=, nl_translate_rapid_response_nmt_en_cy=, nl_translate_rapid_response_nmt_en_da=, nl_translate_rapid_response_nmt_en_de=, nl_translate_rapid_response_nmt_en_el=, nl_translate_rapid_response_nmt_en_eo=, nl_translate_rapid_response_nmt_en_es=, nl_translate_rapid_response_nmt_en_et=, nl_translate_rapid_response_nmt_en_fa=, nl_translate_rapid_response_nmt_en_fi=, nl_translate_rapid_response_nmt_en_fr=, nl_translate_rapid_response_nmt_en_ga=, nl_translate_rapid_response_nmt_en_gl=, nl_translate_rapid_response_nmt_en_gu=, nl_translate_rapid_response_nmt_en_hi=, nl_translate_rapid_response_nmt_en_hr=, nl_translate_rapid_response_nmt_en_ht=, nl_translate_rapid_response_nmt_en_hu=, nl_translate_rapid_response_nmt_en_id=, nl_translate_rapid_response_nmt_en_is=, nl_translate_rapid_response_nmt_en_it=, nl_translate_rapid_response_nmt_en_iw=, nl_translate_rapid_response_nmt_en_ja=, nl_translate_rapid_response_nmt_en_ka=, nl_translate_rapid_response_nmt_en_kn=, nl_translate_rapid_response_nmt_en_ko=, nl_translate_rapid_response_nmt_en_lt=, nl_translate_rapid_response_nmt_en_lv=, nl_translate_rapid_response_nmt_en_mk=, nl_translate_rapid_response_nmt_en_mr=, nl_translate_rapid_response_nmt_en_ms=, nl_translate_rapid_response_nmt_en_mt=, nl_translate_rapid_response_nmt_en_nl=, nl_translate_rapid_response_nmt_en_no=, nl_translate_rapid_response_nmt_en_pl=, nl_translate_rapid_response_nmt_en_pt=, nl_translate_rapid_response_nmt_en_ro=, nl_translate_rapid_response_nmt_en_ru=, nl_translate_rapid_response_nmt_en_sk=, nl_translate_rapid_response_nmt_en_sl=, nl_translate_rapid_response_nmt_en_sq=, nl_translate_rapid_response_nmt_en_sv=, nl_translate_rapid_response_nmt_en_sw=, nl_translate_rapid_response_nmt_en_ta=, nl_translate_rapid_response_nmt_en_te=, nl_translate_rapid_response_nmt_en_th=, nl_translate_rapid_response_nmt_en_tl=, nl_translate_rapid_response_nmt_en_tr=, nl_translate_rapid_response_nmt_en_uk=, nl_translate_rapid_response_nmt_en_ur=, nl_translate_rapid_response_nmt_en_vi=, nl_translate_rapid_response_nmt_en_zh=, nl_translate_rapid_response_nmt_eo_en=, nl_translate_rapid_response_nmt_es_en=, nl_translate_rapid_response_nmt_et_en=, nl_translate_rapid_response_nmt_fa_en=, nl_translate_rapid_response_nmt_fi_en
+11-06 22:03:41.791  2982  3602 I MLKitRemoteConfigSaver: Creating remote config settings: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.RemoteConfig
+11-06 22:03:42.085  2982  3602 D MLKitRemoteConfigSaver: Succeeded writing remote config settings: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.RemoteConfig:
+11-06 22:03:42.085  2982  3602 D MLKitRemoteConfigSaver: {"configs_key":{"integration_test_key":"\"integration_test_value\"","nl_smartreply_context_regex_avoidlist":"\"\"","nl_smartreply_context_regex_blacklist":"\"\"","nl_smartreply_input_regex_avoidlist":"\"(?i).*amber alert.*,(?i).*http.*|.*www.*\"","nl_smartreply_input_regex_blacklist":"\"(?i).*amber alert.*,(?i).*http.*|.*www.*\"","nl_smartreply_output_regex_avoidlist":"\"(?i)lmao,(?i)you welcome!,(?i)Love you to :\\\\),😘,😙,😚,💍,(?i)i'm good and you,(?i).*(\\\\b)man\\\\pP*($|\\\\s.*),(?i).*(\\\\b)woman\\\\pP*($|\\\\s.*),(?i).*(\\\\b)men\\\\pP*($|\\\\s.*),(?i).*(\\\\b)women\\\\pP*($|\\\\s.*),(?i).*(\\\\b)boy\\\\pP*($|\\\\s.*),(?i).*(\\\\b)girl\\\\pP*($|\\\\s.*),(?i).*(\\\\b)babe\\\\pP*($|\\\\s.*),(?i).*(\\\\b)baby\\\\pP*($|\\\\s.*),(?i).*(\\\\b)sir\\\\pP*($|\\\\s.*)\"","nl_smartreply_output_regex_blacklist":"\"(?i)lmao,(?i)you welcome!,(?i)Love you to :\\\\),😘,😙,😚,💍,(?i)i'm good and you,(?i).*(\\\\b)man\\\\pP*($|\\\\s.*),(?i).*(\\\\b)woman\\\\pP*($|\\\\s.*),(?i).*(\\\\b)men\\\\pP*($|\\\\s.*),(?i).*(\\\\b)women\\\\pP*($|\\\\s.*),(?i).*(\\\\b)boy\\\\pP*($|\\\\s.*),(?i).*(\\\\b)girl\\\\pP*($|\\\\s.*),(?i).*(\\\\b)babe\\\\pP*($|\\\\s.*),(?i).*(\\\\b)baby\\\\pP*($|\\\\s.*),(?i).*(\\\\b)sir\\\\pP*($|\\\\s.*)\"","nl_toxicity_detection_is_abuse_client":"\"false\"","nl_translate_rapid_response_nmt_af_en":"","nl_translate_rapid_response_nmt_ar_en":"","nl_translate_rapid_response_nmt_be_en":"","nl_translate_rapid_response_nmt_bg_en":"","nl_translate_rapid_response_nmt_bn_en":"","nl_translate_rapid_response_nmt_ca_en":"","nl_translate_rapid_response_nmt_cs_en":"","nl_translate_rapid_response_nmt_cy_en":"","nl_translate_rapid_response_nmt_da_en":"","nl_translate_rapid_response_nmt_de_en":"","nl_translate_rapid_response_nmt_el_en":"","nl_translate_rapid_response_nmt_en_af":"","nl_translate_rapid_response_nmt_en_ar":"","nl_translate_rapid_response_nmt_en_be":"","nl_translate_rapid_response_nmt_en_bg":"","nl_translate_rapid_response_nmt_en_bn":"","nl_translate_rapid_response_nmt_en_ca":"","nl_translate_rapid_response_nmt_en_cs":"","nl_translate_rapid_response_nmt_en_cy":"","nl_translate_rapid_response_nmt_en_da":"","nl_translate_rapid_response_nmt_en_de":"","nl_translate_rapid_response_nmt_en_el":"","nl_translate_rapid_response_nmt_en_eo":"","nl_translate_rapid_response_nmt_en_es":"","nl_translate_rapid_response_nmt_en_et":"","nl_translate_rapid_response_nmt_en_fa":"","nl_translate_rapid_response_nmt_en_fi":"","nl_translate_rapid_response_nmt_en_fr":"","nl_translate_rapid_response_nmt_en_ga":"","nl_translate_rapid_response_nmt_en_gl":"","nl_translate_rapid_response_nmt_en_gu":"","nl_translate_rapid_response_nmt_en_hi":"","nl_translate_rapid_response_nmt_en_hr":"","nl_translate_rapid_response_nmt_en_ht":"","nl_translate_rapid_response_nmt_en_hu":"","nl_translate_rapid_response_nmt_en_id":"","nl_translate_rapid_response_nmt_en_is":"","nl_translate_rapid_response_nmt_en_it":"","nl_translate_rapid_response_nmt_en_iw":"","nl_translate_rapid_response_nmt_en_ja":"","nl_translate_rapid_response_nmt_en_ka":"","nl_translate_rapid_response_nmt_en_kn":"","nl_translate_rapid_response_nmt_en_ko":"","nl_translate_rapid_response_nmt_en_lt":"","nl_translate_rapid_response_nmt_en_lv":"","nl_translate_rapid_response_nmt_en_mk":"","nl_translate_rapid_response_nmt_en_mr":"","nl_translate_rapid_response_nmt_en_ms":"","nl_translate_rapid_response_nmt_en_mt":"","nl_translate_rapid_response_nmt_en_nl":"","nl_translate_rapid_response_nmt_en_no":"","nl_translate_rapid_response_nmt_en_pl":"","nl_translate_rapid_response_nmt_en_pt":"","nl_translate_rapid_response_nmt_en_ro":"","nl_translate_rapid_response_nmt_en_ru":"","nl_translate_rapid_response_nmt_en_sk":"","nl_translate_rapid_response_nmt_en_sl":"","nl_translate_rapid_response_nmt_en_sq":"","nl_translate_rapid_response_nmt_en_sv":"","nl_translate_rapid_response_nmt_en_sw":"","nl_translate_rapid_response_nmt_en_ta":"","nl_translate_rapid_response_nmt_en_te":"","nl_translate_rapid_response_nmt_en_th":"","nl_translate_rapid_response_nmt_en_
+11-06 22:03:42.085  2982  3602 D MLKit RemoteConfigRestC: Got remote config.
+11-06 22:04:14.766  1481  4888 I GmsDebugLogger: [53] +mlkit.barcode.ui:0
+11-06 22:04:18.969  1481  3007 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+11-06 22:04:18.969  1481  3007 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+11-06 22:04:19.232  1481  3862 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+11-06 22:04:19.232  1481  3862 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+11-06 22:04:19.342  1481  4889 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+11-06 22:04:19.342  1481  4889 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+11-06 22:04:19.483  1481  3854 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+11-06 22:04:19.483  1481  3854 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+11-06 22:04:19.513  1481  5049 I GmsDebugLogger: [101] +mlkit.ocr.common:1
+11-06 22:04:22.260  2982  5082 I DynamiteModule: Considering local module com.google.mlkit.dynamite.text.latin:10000 and remote module com.google.mlkit.dynamite.text.latin:0
+11-06 22:04:22.260  2982  5082 I DynamiteModule: Selected local version of com.google.mlkit.dynamite.text.latin
+11-06 22:04:22.469  2982  5095 I native  : I0000 00:00:1794002662.469568    5095 tflite_model_pooled_runner.cc:625] Loading mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/conv_model.fb
+11-06 22:04:22.477  2982  5095 I native  : I0000 00:00:1794002662.476997    5095 tflite_model_pooled_runner.cc:636] Loading mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/lstm_model.fb
+11-06 22:04:22.482  2982  5085 I native  : I0000 00:00:1794002662.482419    5085 tflite_model_pooled_runner.cc:625] Loading mlkit-google-ocr-models/gocr/layout/line_splitting_custom_ops/model.tflite
+11-06 22:04:22.482  2982  5085 I native  : I0000 00:00:1794002662.482838    5085 tflite_model_pooled_runner.cc:625] Loading mlkit-google-ocr-models/gocr/layout/line_clustering_custom_ops/model.tflite
+11-06 22:04:27.017  2982  5132 I native  : I0000 00:00:1794002667.017741    5132 package.cc:81] Load: No checksum: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.translate.models/ar_en/merged_dict_ar_en_25_both.bin
+11-06 22:04:27.028  2982  5132 I native  : I0000 00:00:1794002667.028388    5132 package.cc:81] Load: No checksum: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.translate.models/ar_en/merged_dict_ar_en_25_from_en.bin
+11-06 22:04:27.028  2982  5132 I native  : I0000 00:00:1794002667.028798    5132 package.cc:81] Load: No checksum: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.translate.models/ar_en/merged_dict_ar_en_25_update.bin
+11-06 22:04:27.175  2982  5132 I native  : I1106 22:04:27.175341    5132 uniform_model.cc:316] Instantiating UniformModel for language=ar src_script= tgt_script= top_k=1 model_store=compact version=, method_type=METHOD_UNSPECIFIED service=translate_ondevice model_path=/data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.translate.models/ar_en/translit_ar resource_to_file_handle_map.size=0 rapid_response=
+11-06 22:04:27.176  2982  5132 I native  : I1106 22:04:27.176138    5132 uniform_model.cc:235] Resolved Model Path: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.translate.models/ar_en/translit_ar
+11-06 22:04:27.176  2982  5132 I native  : I1106 22:04:27.176247    5132 fst_translit_model.cc:88] Loading decoder from: /data/user/0/com.gamelingo.ai/no_backup/com.google.mlkit.translate.models/ar_en/translit_ar/model.fst
+11-06 22:05:20.769  1481  3153 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: mlkit.barcode.ui:0
+11-06 22:05:20.853  1481  3153 I ChimeraConfigurator: Detected pending changes for urgent request: [mlkit.barcode.ui]. Pending module sets: container:2318189190800+mlkit.barcode.ui+vision.barcode,tflite_dynamite:2640104055100800+tflite_dynamite
+11-06 22:05:20.884  1481  3153 W ZappDownloader: No successful module downloads for requested features [mlkit.barcode.ui].
+11-06 22:05:20.890  1481  3153 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+11-06 22:05:21.060  1481  3153 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+11-06 22:05:21.257  1481  4891 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: mlkit.barcode.ui:0
+11-06 22:05:21.272  1481  4891 I ChimeraConfigurator: Detected pending changes for urgent request: [mlkit.barcode.ui]. Pending module sets: container:2318189190800+mlkit.barcode.ui+vision.barcode,tflite_dynamite:2640104055100800+tflite_dynamite
+11-06 22:05:21.311  1481  4891 W ZappDownloader: No successful module downloads for requested features [mlkit.barcode.ui].
+11-06 22:05:21.320  1481  4891 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+11-06 22:05:31.395  5676  6013 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+11-06 22:05:34.969  2982  3385 I TestRunner: finished: a_referenceScreenshot_bothModes(com.gamelingo.ai.ReferencePipelineTest)
+11-06 22:05:34.976  2982  3385 I TestRunner: started: b_overlayWindowsRenderOnDevice(com.gamelingo.ai.ReferencePipelineTest)
+11-06 22:05:42.732  5676  6196 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: mlkit.barcode.ui:0
+11-06 22:05:42.753  5676  6196 I ChimeraConfigurator: Detected pending changes for urgent request: [mlkit.barcode.ui]. Pending module sets: container:2318189190800+mlkit.barcode.ui+vision.barcode,tflite_dynamite:2640104055100800+tflite_dynamite
+11-06 22:05:42.764  5676  6196 W ZappDownloader: No successful module downloads for requested features [mlkit.barcode.ui].
+11-06 22:05:42.781  5676  6196 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+11-06 22:05:43.405  5676  6196 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+11-06 22:05:54.163  5676  6449 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+11-06 22:05:58.178  2982  3385 I TestRunner: finished: b_overlayWindowsRenderOnDevice(com.gamelingo.ai.ReferencePipelineTest)
+11-06 22:06:00.426  2982  3385 E THREAD_STATE:     com.google.mlkit.common.sdkinternal.MlKitThreadPool.zzd(com.google.mlkit:common@@18.11.0:2)
+11-06 22:06:00.426  2982  3385 E THREAD_STATE:     com.google.mlkit.common.sdkinternal.zzk.run(Unknown Source:2)
+11-06 22:06:00.426  2982  3385 E THREAD_STATE:     com.google.mlkit.common.sdkinternal.zzb.run(com.google.mlkit:common@@18.11.0:2)
+11-06 22:06:00.426  2982  3385 E THREAD_STATE:     com.google.mlkit.common.sdkinternal.MlKitThreadPool.zzd(com.google.mlkit:common@@18.11.0:2)
+11-06 22:06:00.426  2982  3385 E THREAD_STATE:     com.google.mlkit.common.sdkinternal.zzk.run(Unknown Source:2)
+11-06 22:06:00.451  2982  3385 I TestRunner: run finished: 2 tests, 0 failed, 0 ignored
+11-06 22:06:00.936  2888  2888 I AndroidRuntime: VM exiting with result code 0.

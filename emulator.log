@@ -1,0 +1,31 @@
+== freeing disk
+/dev/root        72G   47G   26G  65% /
+== installing emulator image
+yes: standard output: Broken pipe
+Loading package information...                                                  
+Loading local repository...                                                     
+
+
+x86_64
+Loading local repository...                                                     [=========                              ] 25% Loading local repository...       Auto-selecting single ABI x86_64
+avdmanager exit 0
+total 16
+drwxr-xr-x 3 runner runner 4096 Nov  6 22:02 .
+drwxr-xr-x 3 runner runner 4096 Nov  6 22:02 ..
+drwxr-xr-x 2 runner runner 4096 Nov  6 22:02 test.avd
+-rw-r--r-- 1 runner runner  103 Nov  6 22:02 test.ini
+test
+== booting
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+booted after 40s
+== installing APKs
+Performing Streamed Install
+Success
+Performing Streamed Install
+Success
+== running tests
+instrument exit 0
+/sdcard/Android/data/com.gamelingo.ai/files/test-output/: 10 files pulled, 0 skipped. 8.1 MB/s (3906567 bytes in 0.459s)
+OK: killing emulator, bye bye
+OK

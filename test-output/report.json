@@ -1,0 +1,204 @@
+{
+  "device": "sdk_gphone64_x86_64 API 34 x86_64",
+  "openCv": true,
+  "modelDownloadOk": true,
+  "modelDownloadMs": 45185,
+  "modes": [
+    {
+      "mode": "OCR_BLACK",
+      "image": "01-mode1-ocr-black.png",
+      "regions": [
+        {
+          "text": "Hide",
+          "confidence": 0.696093738079071,
+          "box": "1974 55 2057 76"
+        },
+        {
+          "text": "Skip",
+          "confidence": 0.676562488079071,
+          "box": "1497 56 1577 78"
+        },
+        {
+          "text": "Auto",
+          "confidence": 0.617968738079071,
+          "box": "1647 56 1732 75"
+        },
+        {
+          "text": "Back",
+          "confidence": 0.7046874761581421,
+          "box": "1339 57 1425 75"
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.7421875,
+          "box": "1841 58 1903 75"
+        },
+        {
+          "text": "\"She's been hiding in her room since morning, trying her best to stay out of my sight.\"",
+          "confidence": 0.884518027305603,
+          "box": "386 834 1547 861"
+        }
+      ],
+      "items": [
+        {
+          "source": "Hide",
+          "translated": "إخفاء",
+          "shownAs": "OCR_PANEL",
+          "rect": "1904,21,2127,110"
+        },
+        {
+          "source": "Skip",
+          "translated": "تخطي",
+          "shownAs": "OCR_PANEL",
+          "rect": "1426,23,1649,112"
+        },
+        {
+          "source": "Auto",
+          "translated": "تلقائي",
+          "shownAs": "OCR_PANEL",
+          "rect": "1579,22,1800,109"
+        },
+        {
+          "source": "Back",
+          "translated": "رجوع",
+          "shownAs": "OCR_PANEL",
+          "rect": "1272,23,1493,110"
+        },
+        {
+          "source": "Menu",
+          "translated": "القائمة",
+          "shownAs": "OCR_PANEL",
+          "rect": "1762,23,1983,110"
+        },
+        {
+          "source": "\"She's been hiding in her room since morning, trying her best to stay out of my sight.\"",
+          "translated": "\"لقد كانت تختبئ في غرفتها منذ الصباح، مما يجعل قصارى جهدها للبقاء بعيدا عن عيني\".",
+          "shownAs": "OCR_PANEL",
+          "rect": "360,802,1573,893"
+        }
+      ],
+      "ocrMs": 6103,
+      "translateMs": 2,
+      "visualMs": 0,
+      "renderMs": 5,
+      "totalMs": 6110,
+      "notes": [],
+      "translationError": null,
+      "originalWordsStillReadable": 0,
+      "originalWordsTotal": 17,
+      "englishConcealed": true
+    },
+    {
+      "mode": "ADVANCED_AI",
+      "image": "02-mode2-ai-replace.png",
+      "regions": [
+        {
+          "text": "Hide",
+          "confidence": 0.696093738079071,
+          "box": "1974 55 2057 76"
+        },
+        {
+          "text": "Skip",
+          "confidence": 0.676562488079071,
+          "box": "1497 56 1577 78"
+        },
+        {
+          "text": "Auto",
+          "confidence": 0.617968738079071,
+          "box": "1647 56 1732 75"
+        },
+        {
+          "text": "Back",
+          "confidence": 0.7046874761581421,
+          "box": "1339 57 1425 75"
+        },
+        {
+          "text": "Menu",
+          "confidence": 0.7421875,
+          "box": "1841 58 1903 75"
+        },
+        {
+          "text": "\"She's been hiding in her room since morning, trying her best to stay out of my sight.\"",
+          "confidence": 0.884518027305603,
+          "box": "386 834 1547 861"
+        }
+      ],
+      "items": [
+        {
+          "source": "Hide",
+          "translated": "إخفاء",
+          "shownAs": "AI_SOLID",
+          "rect": "1929,46,2102,85"
+        },
+        {
+          "source": "Skip",
+          "translated": "تخطي",
+          "shownAs": "AI_SOLID",
+          "rect": "1451,47,1624,87"
+        },
+        {
+          "source": "Auto",
+          "translated": "تلقائي",
+          "shownAs": "AI_SOLID",
+          "rect": "1603,47,1776,83"
+        },
+        {
+          "source": "Back",
+          "translated": "رجوع",
+          "shownAs": "AI_SOLID",
+          "rect": "1296,48,1469,84"
+        },
+        {
+          "source": "Menu",
+          "translated": "القائمة",
+          "shownAs": "AI_SOLID",
+          "rect": "1786,48,1959,84"
+        },
+        {
+          "source": "\"She's been hiding in her room since morning, trying her best to stay out of my sight.\"",
+          "translated": "\"لقد كانت تختبئ في غرفتها منذ الصباح، مما يجعل قصارى جهدها للبقاء بعيدا عن عيني\".",
+          "shownAs": "AI_INPAINT",
+          "rect": "375,823,1558,872"
+        }
+      ],
+      "ocrMs": 5749,
+      "translateMs": 2,
+      "visualMs": 69,
+      "renderMs": 8,
+      "totalMs": 5839,
+      "notes": [],
+      "translationError": null,
+      "originalWordsStillReadable": 0,
+      "originalWordsTotal": 17,
+      "englishConcealed": true
+    }
+  ],
+  "synthetic": [
+    {
+      "mode": "OCR_BLACK",
+      "shownAs": [
+        "OCR_PANEL"
+      ],
+      "translated": [
+        "\"لقد كانت تختبئ في غرفتها منذ الصباح، مما يجعل قصارى جهدها للبقاء بعيدا عن عيني\"."
+      ],
+      "totalMs": 5380,
+      "notes": [],
+      "originalWordsStillReadable": 0,
+      "originalWordsTotal": 12
+    },
+    {
+      "mode": "ADVANCED_AI",
+      "shownAs": [
+        "AI_INPAINT"
+      ],
+      "translated": [
+        "\"لقد كانت تختبئ في غرفتها منذ الصباح، مما يجعل قصارى جهدها للبقاء بعيدا عن عيني\"."
+      ],
+      "totalMs": 9063,
+      "notes": [],
+      "originalWordsStillReadable": 0,
+      "originalWordsTotal": 12
+    }
+  ]
+}
