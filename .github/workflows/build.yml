@@ -69,21 +69,35 @@ jobs:
       - name: Run instrumented tests on Android emulator
         if: steps.testbuild.outcome == 'success'
         continue-on-error: true
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 34
-          target: google_apis
-          arch: x86_64
-          ram-size: 4096M
-          disk-size: 6000M
-          disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
-          script: |
-            adb install -r -g android-app/app/build/outputs/apk/debug/app-debug.apk
-            adb install -r android-app/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
-            adb shell am instrument -w -r com.gamelingo.ai.test/androidx.test.runner.AndroidJUnitRunner > out/instrument.txt 2>&1 || true
-            adb pull /sdcard/Android/data/com.gamelingo.ai/files/test-output out/test-output || true
-            adb logcat -d > out/logcat-full.txt || true
+        timeout-minutes: 40
+        run: |
+          set +e
+          exec > >(tee -a out/emulator.log) 2>&1
+          export PATH=$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH
+          IMG="system-images;android-34;google_apis;x86_64"
+          echo "== installing emulator image"; yes | sdkmanager --install "emulator" "$IMG" > /dev/null; echo "sdkmanager exit $?"
+          echo no | avdmanager create avd -n test -k "$IMG" -d pixel_6 --force
+          echo "== booting"
+          nohup emulator -avd test -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -memory 4096 -partition-size 6000 > out/emulator-process.log 2>&1 &
+          adb wait-for-device
+          for i in $(seq 1 120); do
+            [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ] && echo "booted after $((i*5))s" && break
+            sleep 5
+          done
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          adb shell input keyevent 82
+          echo "== installing APKs"
+          adb install -r -g android-app/app/build/outputs/apk/debug/app-debug.apk
+          adb install -r android-app/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+          echo "== running tests"
+          timeout 1500 adb shell am instrument -w -r com.gamelingo.ai.test/androidx.test.runner.AndroidJUnitRunner > out/instrument.txt 2>&1
+          echo "instrument exit $?"
+          adb pull /sdcard/Android/data/com.gamelingo.ai/files/test-output out/test-output
+          adb logcat -d > out/logcat-full.txt
+          adb emu kill
+          exit 0
 
       - name: Trim logcat
         if: always()
