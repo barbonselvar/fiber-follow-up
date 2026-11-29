@@ -7,7 +7,7 @@ class WhatsApp extends EventEmitter {
  status(){return {state:this.state,ready:this.ready,qr:this.qr,number:this.number,error:this.error};}
  async connect(){this.manual=false;clearTimeout(this.reconnectTimer);if(this.client||this.state==='CONNECTING')return;const generation=++this.generation;this.state='CONNECTING';this.error=null;
   const {Client,LocalAuth}=require('whatsapp-web.js');const QRCode=require('qrcode');
-  const client=new Client({authStrategy:new LocalAuth({dataPath:this.dataPath}),puppeteer:{headless:true,pipe:true,executablePath:this.chromePath,args:['--disable-gpu','--no-first-run']},webVersionCache:{type:'local'}});this.client=client;
+  const client=new Client({authStrategy:new LocalAuth({dataPath:this.dataPath}),puppeteer:{headless:true,pipe:true,executablePath:this.chromePath,args:['--disable-gpu','--no-first-run',...String(process.env.FIBER_CHROME_ARGS||'').split(' ').filter(Boolean)]},webVersionCache:{type:'local'}});this.client=client;
   client.on('qr',async code=>{if(generation!==this.generation)return;this.qr=await QRCode.toDataURL(code,{width:300,margin:2});this.state='QR';this.emit('status');});
   client.on('ready',async()=>{if(generation!==this.generation)return;this.number='+'+client.info.wid.user;const expected=normalizePhone(this.store.settings().sender);if(this.number!==expected){this.error='SENDER_MISMATCH';this.ready=false;this.state='MISMATCH';this.emit('status');await this.disconnect(false);return;}this.qr=null;this.retries=0;this.state='READY';this.ready=true;this.emit('status');});
   client.on('auth_failure',reason=>{this.ready=false;this.state='AUTH_FAILURE';this.error=String(reason);this.emit('status');});

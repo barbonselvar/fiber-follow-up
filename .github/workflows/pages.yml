@@ -26,6 +26,8 @@ jobs:
         env:
           PUPPETEER_SKIP_DOWNLOAD: 'true'
       - run: npm run build
+        env:
+          VITE_API_URL: ${{ vars.FIBER_API_URL }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
