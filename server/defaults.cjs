@@ -1,0 +1,9 @@
+const messages = {
+ ar: `مرحباً السيد/السيدة {customer_name}،\n\nلقد سبق لكم طلب تركيب خدمة الإنترنت بالألياف البصرية (Fibre Optique)، وحسب المعلومات المتوفرة لدينا فقد تم تركيبها.\n\nنرجو منكم تأكيد حالة اشتغال الإنترنت لديكم:\n\n1️⃣ نعم، الإنترنت يعمل بشكل جيد وبدون مشاكل.\n\n2️⃣ نعم، الإنترنت يعمل ولكن أواجه بعض المشاكل.\n\n3️⃣ لا، الإنترنت لا يعمل.\n\nالمرجو الإجابة برقم الاختيار المناسب.\n\nشكراً لتعاونكم.`,
+ fr: `Bonjour {customer_name},\n\nVous avez précédemment demandé l'installation d'une connexion Internet par fibre optique. D'après les informations dont nous disposons, votre installation a été effectuée.\n\nMerci de nous confirmer l'état de votre connexion Internet :\n\n1️⃣ Oui, Internet fonctionne correctement et sans problème.\n\n2️⃣ Oui, Internet fonctionne, mais je rencontre un problème.\n\n3️⃣ Non, Internet ne fonctionne pas.\n\nMerci de répondre avec le numéro correspondant à votre situation.\n\nMerci pour votre collaboration.`
+};
+const replies = {
+ ar:['شكراً على تأكيدكم، نتمنى لكم يوماً سعيداً.','شكراً على ردكم، المرجو توضيح المشكلة التي تواجهونها عن طريق رسالة نصية أو مقطع صوتي.','شكراً على ردكم، سوف تتم متابعة المشكلة والعمل على معالجتها في أقرب وقت ممكن.'],
+ fr:['Merci pour votre confirmation. Nous vous souhaitons une excellente journée.','Merci pour votre réponse. Veuillez nous expliquer le problème rencontré par message texte ou message vocal.',"Merci pour votre réponse. Votre problème sera suivi afin d’être résolu dans les meilleurs délais."]
+};
+module.exports={messages,replies,defaults:{uiLang:'fr',messageLang:'ar',country:'MA',sender:'',onboarded:false,theme:'light',autoReply:true,dryRun:false,fallback:false,waitMinutes:1440,intervalSeconds:30,startHour:8,endHour:20,retentionDays:365,background:true,notifications:true,startup:false,lan:false,messages,replies}};

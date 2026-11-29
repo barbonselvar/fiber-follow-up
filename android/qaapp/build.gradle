@@ -1,0 +1,11 @@
+plugins { id 'com.android.test' }
+android {
+ namespace 'local.fiber.followup.test'
+ compileSdk 35
+ targetProjectPath ':app'
+ defaultConfig { minSdk 26; targetSdk 35; testInstrumentationRunner 'local.fiber.followup.test.PairingRunner' }
+ signingConfigs { release { storeFile file('../../tools/fiber-release.jks'); storePassword System.getenv('FIBER_KEYSTORE_PASSWORD') ?: ''; keyAlias 'fiber'; keyPassword System.getenv('FIBER_KEYSTORE_PASSWORD') ?: '' } }
+ buildTypes { debug { signingConfig signingConfigs.release } }
+ experimentalProperties['android.experimental.self-instrumenting'] = false
+}
+
