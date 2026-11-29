@@ -70,4 +70,5 @@ export async function webApi(method:string,path:string,body:any={}):Promise<any>
  })();
  if(method!=='GET')save();return r;
 }
-export function waLink(phoneNumber:string,text:string){return 'https://wa.me/'+String(phoneNumber).replace(/\D/g,'')+'?text='+encodeURIComponent(text);}
+// WhatsApp click-to-chat links corrupt keycap emoji (1️⃣ → �): write them as bold digits (*1*) instead.
+export function waLink(phoneNumber:string,text:string){const safe=String(text).replace(/([0-9#*])️?⃣/g,'*$1*');return 'https://wa.me/'+String(phoneNumber).replace(/\D/g,'')+'?text='+encodeURIComponent(safe);}
